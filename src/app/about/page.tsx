@@ -1,3 +1,11 @@
+import { sitePageMetadata } from '@/util/site';
+
+export const metadata = sitePageMetadata(
+  '/about',
+  'About',
+  'About Clint Wang and this site, including its topics and the animation on the homepage.',
+);
+
 export default function AboutPage() {
   return (
     <div className="min-h-screen w-full px-4 py-8 flex items-center justify-center">

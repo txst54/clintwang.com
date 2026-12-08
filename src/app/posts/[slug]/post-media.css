@@ -1,0 +1,102 @@
+.post-section-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 18px;
+  margin-bottom: 24px;
+}
+
+.post-figure,
+.post-photo-pair {
+  margin-bottom: 24px;
+}
+
+.post-figure figcaption {
+  margin-top: 8px;
+}
+
+.post-photo {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.post-cover .post-photo {
+  aspect-ratio: 1.85;
+  max-height: 20.5rem;
+  object-fit: cover;
+  object-position: 50% 54%;
+}
+
+.post-portrait {
+  max-width: 27rem;
+  margin-inline: auto;
+}
+
+.post-photo-pair,
+.post-shell-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.post-figure .post-photo-pair,
+.post-photo-pair .post-figure {
+  margin-bottom: 0;
+}
+
+.post-crop .post-photo,
+.post-shell-grid .post-photo {
+  aspect-ratio: var(--crop-ratio, 1);
+  object-fit: cover;
+  object-position: 50% var(--focus, 55%);
+}
+
+.post-shell-grid .post-photo:last-child {
+  grid-column: 1 / -1;
+  aspect-ratio: 1.5;
+}
+
+.post-clip {
+  max-width: 38rem;
+}
+
+.post-clip video {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1;
+  background: #eee;
+}
+
+@media (min-width: 768px) {
+  .post-shell-grid {
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+  }
+
+  .post-shell-grid .post-photo:nth-child(-n+3) {
+    grid-column: span 4;
+    aspect-ratio: 1.4;
+  }
+
+  .post-shell-grid .post-photo:nth-child(n+4) {
+    grid-column: span 3;
+    aspect-ratio: 1.05;
+  }
+
+  .post-clip {
+    max-width: none;
+  }
+
+  .post-clip video {
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    object-position: 50% 64%;
+  }
+}
+
+@media (max-width: 480px) {
+  .post-cover .post-photo {
+    aspect-ratio: 4 / 3;
+    object-position: 50% 64%;
+  }
+}

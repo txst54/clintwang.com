@@ -1,10 +1,17 @@
 // src/app/posts/page.js
 
 import Link from 'next/link';
-import Posts from "@/util/posts.ts";
+import { getPosts } from '@/util/posts';
+import { sitePageMetadata } from '@/util/site';
+
+export const metadata = sitePageMetadata(
+  '/posts',
+  'All Posts',
+  'Read Clint Wang’s articles and project write-ups on computer graphics, systems, mathematics, and art.',
+);
 
 export default function PostsPage() {
-  const posts = new Posts().posts;
+  const posts = getPosts();
 
   return (
     <div className="max-w-4xl mx-auto my-12 px-4">
@@ -13,7 +20,7 @@ export default function PostsPage() {
         {posts.map(post => (
           <li key={post.slug}>
             <Link
-              href={`/posts/${post.slug}`}
+              href={post.path}
               className="text-black hover:text-zinc-600 underline text-lg"
             >
               {post.title}

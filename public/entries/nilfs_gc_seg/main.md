@@ -3,6 +3,8 @@ author:
 - Clint Wang, Jeffery Xu
 date: December 2025
 title: Evaluating LFS Segment Cleaning Policies in NILFS2
+description: Benchmarking segment cleaning policies in NILFS2 and testing how hot and cold data segregation affects write costs and disk utilization.
+cover: nilfs_seg_images/write_cost_vs_utilization_comparison.png
 ---
 
 # Introduction

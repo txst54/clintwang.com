@@ -1,9 +1,16 @@
 import React from "react";
-import Posts from "@/util/posts";
+import { getPosts } from "@/util/posts";
+import { SITE_NAME, sitePageMetadata } from "@/util/site";
 import Link from "next/link";
 
+export const metadata = sitePageMetadata(
+  '/',
+  SITE_NAME,
+  'Clint Wang writes about computer graphics, systems, mathematics, and art.',
+);
+
 export default function Home() {
-  const posts = new Posts().posts;
+  const posts = getPosts();
 
   return (
     <div className="relative w-full min-h-screen overflow-hidden md:-mt-32">
@@ -42,7 +49,7 @@ export default function Home() {
             {posts.map((post) => (
               <li key={post.slug}>
                 <Link
-                  href={`/posts/${post.slug}`}
+                  href={post.path}
                   className="text-black hover:text-zinc-600 text-sm sm:text-base"
                 >
                   {post.title}

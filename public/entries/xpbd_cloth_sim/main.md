@@ -4,6 +4,8 @@ author:
 date:
   - May 2026
 title: Implementing High-Resolution Cloth and Origami Simulations on GPU using XPBD
+description: Building a GPU cloth and origami simulator with XPBD, from triangle and particle cloth models to hinge constraints for folding paper.
+cover: triangle-cloth.png
 ---
 
 # Introduction and Theory
