@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
 
-export const SITE_URL = 'https://clintwang.com';
+export const SITE_URL = 'https://www.clintwang.com';
 export const SITE_NAME = 'Clint Wang';
 
 export function sitePageMetadata(path: string, title: string, description: string): Metadata {
