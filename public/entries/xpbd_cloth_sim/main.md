@@ -1,8 +1,6 @@
 ---
 author:
 - Clint Wang
-bibliography:
-- sample.bib
 date:
   - May 2026
 title: Implementing High-Resolution Cloth and Origami Simulations on GPU using XPBD

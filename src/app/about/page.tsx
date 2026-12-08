@@ -10,8 +10,6 @@ export default function AboutPage() {
         <div className="w-full px-2 md:px-0">
           <h2 className="text-2xl md:text-4xl font-serif">Architecture</h2>
           <p className="md:text-lg mt-4 text-left">
-            {/*The animation featured on the home page is a path tracer rendered using WebGL ES 3.0 shaders*/}
-            {/*compiled directly to the GPU. */}
             The animation featured on the home page is a pre-rendered interpolation of decoded latent spaces for an
             autoencoder that encodes images of handwritten digits and decodes latent space as bezier curves.
             The site is built using Next.js and styled using TailwindCSS.

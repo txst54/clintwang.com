@@ -1,4 +1,3 @@
-import { Canvas } from "@/components/hero/canvas";
 import React from "react";
 import Posts from "@/util/posts";
 import Link from "next/link";
@@ -8,8 +7,6 @@ export default function Home() {
 
   return (
     <div className="relative w-full min-h-screen overflow-hidden md:-mt-32">
-      {/* <Canvas /> */}
-
       <div className="w-screen min-h-screen grid grid-cols-1 md:grid-cols-3">
         {/* Hero + Video */}
         <div className="flex flex-col justify-center items-center h-full w-full py-12 order-1 md:order-2">
