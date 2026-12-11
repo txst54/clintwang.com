@@ -1,7 +1,7 @@
 ---
 title: Forging a steel helmet using papercraft techniques
 author: Clint Wang
-date: '2026-12-08T12:00:00Z'
+date: '2026-12-11T12:00:00Z'
 description: Forging and shaping a steel helmet using techniques borrowed from origami.
 cover: helmet-on-display.jpg
 ---
@@ -62,10 +62,14 @@ To form the dome, I raised the top and sank the steel around it, working from to
 
 Origami gave me a way to think about it. In designing origami, when you allocate a flap, you have to carry the displacement to the edge of the sheet so the paper can lie flat. This is the fundamental philosophy behind circle packing. I took the same approach with the steel. I gathered the raised areas into a few distinct ridges, then worked those ridges out toward the edge.
 
-### The Material Scaling Law
-Dealing with warping leads to the biggest nuance. I started off with a full helmet in-mind so I cut out a large sheet of steel and was working with it. I discovered I barely made any progress even though I was spending hours on it. I wanted to model how bending effort scales with steel surface area and it reminded me of a similar scaling law I have been trying to model with origami.
+### The Material Scaling Pattern
+Dealing with warping leads to the biggest nuance. I started off with a full helmet in-mind so I cut out a large sheet of steel and was working with it. I discovered I barely made any progress even though I was spending hours on it. I wanted to model how bending effort scales with steel surface area and it reminded me of a similar scaling pattern I have seen with origami.
 
-In origami, adding slightly more detail can take disproportionately more paper. Kota Imai’s drone beetle uses a 15 × 15 cm square, while his Japanese spiny lobster uses a 100 × 100 cm square. That’s about 6.7 times the side length.
+In origami, the cost of adding detail can be disproportionately large. Kota Imai’s drone beetle uses a 15 × 15 cm square, while his Japanese spiny lobster uses a 100 × 100 cm square, over 44 times as much paper. Yet when scaled to the same volume, the lobster arguably has only a modest increase in exposed surface area. I estimate the exact scaling bounds [here](origami_scaling). 
+
+Much of this additional paper is consumed not by the visible details themselves, but by the folding structures necessary to produce them. These structures introduce additional layers, bulk, and folding difficulty. As a result, increasing geometric complexity can yield diminishing aesthetic returns at a rapidly increasing material and structural cost.
+
+<!-- In origami, adding slightly more detail can take disproportionately more paper. Kota Imai’s drone beetle uses a 15 × 15 cm square, while his Japanese spiny lobster uses a 100 × 100 cm square. That’s about 6.7 times the side length.
 
 To compare their detail, imagine scaling both models to the same volume, then unwrapping their exposed surfaces. Call the resulting surface area $a$. Even with all its tiny spines, I’d estimate that the lobster has at most twice the exposed area of the beetle.
 
@@ -94,14 +98,16 @@ f(a) \geq f(1)\,a^{\log_2 r},
 \qquad \log_2 r \approx 2.74.
 $$
 
-Under this model, the required paper side length grows as fast as $a^{2.74}$, or quadratically. All that extra paper also means more layers to fold and hide which creates bulk in the folded model. This is why it is typically not worth it to design and fold super complex origami models.
+Under this model, the required paper side length grows as fast as $a^{2.74}$, or quadratically. All that extra paper also means more layers to fold and hide which creates bulk in the folded model. This is why it is typically not worth it to design and fold super complex origami models. -->
 
-For making my helmet, I wanted to know how bending effort scales with the area of steel. The origami model gave me two quantities to compare.
+<!-- For making my helmet, I wanted to know how bending effort scales with the area of steel. The origami model gave me two quantities to compare.
 
 - **Surface area, $a$.** In origami, I used the exposed area of the finished model as a rough measure of detail. With steel, I could cut away material and weld pieces together, so most of the sheet I shaped would remain visible. The closest equivalent to $a$ was the area of steel I had to shape.
 - **Shaping effort.** In the origami model, $f(a)$ is the side length of the starting square. Box pleating gives a way to connect that length to effort. At a fixed grid spacing, doubling the side length doubles the number of rows and columns, which leaves four times as many grid cells to work with. If the work of collapsing the grid roughly follows the number of cells, effort grows faster than the paper’s side length.
 
-That gave me a hypothesis for the helmet. Bending time of steel grows at least quadratically with the area of the steel. If that held, halving the area would cut the bending time to a quarter or less.
+That gave me a hypothesis for the helmet. Bending time of steel grows at least quadratically with the area of the steel. If that held, halving the area would cut the bending time to a quarter or less. -->
+
+When working with steel, the effort required to create structures to minimize warping scales disproportionately to the surface area of the steel. 
 I’d already spent hours making slow progress on the full helmet, so I cut the sheet down to make a half helmet that covered my forehead and eyes and reached my nose. With less steel to move, raising and sinking went much faster, taking around 10 hours.
 
 <figure class="post-figure post-crop" style="--crop-ratio: 1.6; max-width: 38rem; margin-inline: auto">
