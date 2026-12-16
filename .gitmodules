@@ -1,0 +1,4 @@
+[submodule "vendor/wgpudl"]
+	path = vendor/wgpudl
+	url = https://github.com/txst54/wgpudl.git
+	branch = prototype
